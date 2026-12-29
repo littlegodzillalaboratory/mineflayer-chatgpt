@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@openai/guardrails": "^0.3.0",
-    "@secretlint/core": "^13.0.5",
+    "@secretlint/core": "^15.2.0",
     "@secretlint/secretlint-rule-preset-recommend": "^13.0.5",
     "leo-profanity": "^1.9.0",
     "mineflayer": "^4.39.0",
