@@ -47,14 +47,22 @@ Set the configuration:
 
 ```javascript
 bot.chatgpt.setConfig({
+    // Required, no default
     messageApiKey: 'sk-1234567890abcdef',
+    // Required when enableModeration is true, no default
     moderationApiKey: 'sk-1234567890abcdef',
+    // Optional, all values below are the defaults
+    messageBaseURL: 'https://api.openai.com/v1',
     model: 'gpt-5.6',
+    instructions: 'You are a helpful assistant in a Minecraft world. Answer questions and provide information relevant to the game.',
     historySize: 20,
+    enableSecurityInstructions: true,
     enableModeration: true,
     coolDownInSeconds: 15,
     minimumReplyConfidenceScore: 0.9,
-    enableMessageLogging: true
+    minimumJailbreakConfidenceScore: 0.7,
+    enableMessageLogging: false,
+    fallbackMessage: 'Sorry, I cannot provide a response to that message.'
 });
 ```
 
@@ -62,7 +70,7 @@ bot.chatgpt.setConfig({
 
 ```javascript
 bot.chatgpt.setConfig({
-    messageApiKey: 'not-needed-by-local-server',
+    messageApiKey: 'some-key',
     messageBaseURL: 'http://localhost:8080/v1',
     moderationApiKey: 'sk-1234567890abcdef'
 });
