@@ -4,11 +4,12 @@
 
 <!-- BEGIN:BADGES -->
 [![Build Status](https://github.com/littlegodzillalaboratory/mineflayer-chatgpt/workflows/CI/badge.svg)](https://github.com/littlegodzillalaboratory/mineflayer-chatgpt/actions?query=workflow%3ACI)
-[![Dependencies Status](https://img.shields.io/librariesio/release/npm/mineflayer-chatgpt)](https://libraries.io/npm/mineflayer-chatgpt)
 [![Code Scanning Status](https://github.com/littlegodzillalaboratory/mineflayer-chatgpt/workflows/CodeQL/badge.svg)](https://github.com/littlegodzillalaboratory/mineflayer-chatgpt/actions?query=workflow%3ACodeQL)
 [![Coverage Status](https://coveralls.io/repos/github/littlegodzillalaboratory/mineflayer-chatgpt/badge.svg?branch=main)](https://coveralls.io/r/littlegodzillalaboratory/mineflayer-chatgpt?branch=main)
-[![Security Status](https://snyk.io/test/github/littlegodzillalaboratory/mineflayer-chatgpt/badge.svg)](https://snyk.io/test/github/littlegodzillalaboratory/mineflayer-chatgpt)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/littlegodzillalaboratory/mineflayer-chatgpt/badge)](https://scorecard.dev/viewer/?uri=github.com/littlegodzillalaboratory/mineflayer-chatgpt)
 [![Published Version](https://img.shields.io/npm/v/mineflayer-chatgpt.svg)](https://www.npmjs.com/package/mineflayer-chatgpt)
+[![Dependencies Status](https://img.shields.io/badge/dependencies-npmgraph-blue)](https://npmgraph.js.org/?q=mineflayer-chatgpt#color=outdated)
+[![Security Status](https://snyk.io/test/github/littlegodzillalaboratory/mineflayer-chatgpt/badge.svg)](https://snyk.io/test/github/littlegodzillalaboratory/mineflayer-chatgpt)
 <!-- END:BADGES -->
 
 # Mineflayer ChatGPT
@@ -168,7 +169,7 @@ Mineflayer ChatGPT attempts to implement [OWASP Top 10 LLM apps](https://owasp.o
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://littlegodzillalaboratory.github.io/mineflayer-chatgpt/complexity/plato/index.html)
+* [Code complexity report](https://littlegodzillalaboratory.github.io/mineflayer-chatgpt/complexity/eslint.txt)
 * [Unit tests report](https://littlegodzillalaboratory.github.io/mineflayer-chatgpt/test/mocha.txt)
 * [Test coverage report](https://littlegodzillalaboratory.github.io/mineflayer-chatgpt/coverage/c8/index.html)
 * [Integration tests report](https://littlegodzillalaboratory.github.io/mineflayer-chatgpt/test-integration/mocha.txt)
