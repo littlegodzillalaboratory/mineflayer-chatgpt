@@ -13,6 +13,6 @@ stop-minecraft-server:
 	docker rm $$(docker stop $$(docker ps -a | grep itzg/minecraft-server | awk -v i="^$$1.*" '{if($$2~i){print$$1}}'))
 
 get-minecraft-server-ip-address:
-	@docker inspect -f '{{ .NetworkSettings.IPAddress}}' $$(docker ps -a | grep itzg/minecraft-server | awk -v i="^$$1.*" '{if($$2~i){print$$1}}')
+	@docker inspect -f '{{ range .NetworkSettings.Networks }}{{ .IPAddress }}{{ end }}' $$(docker ps -a | grep itzg/minecraft-server | awk -v i="^$$1.*" '{if($$2~i){print$$1}}')
 
 .PHONY: install-mineflayer-chatgpt start-minecraft-server stop-minecraft-server get-minecraft-server-ip-address
