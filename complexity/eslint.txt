@@ -1,0 +1,5 @@
+Checked 8 files, found 0 errors and 1 warning.
+
+lib/message-client.js
+  154:3  warning  Method '_parseStructuredReply' has a complexity of 13. Maximum allowed is 10.  complexity
+

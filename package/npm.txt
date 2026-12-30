@@ -1,0 +1,59 @@
+npm notice
+npm notice 📦  mineflayer-chatgpt@2.0.1-pre.0
+npm notice Tarball Contents
+npm notice 366B .bob.json
+npm notice 76B .github/actionlint.yaml
+npm notice 95B .github/CODEOWNERS
+npm notice 11.5kB .github/copilot-instructions.md
+npm notice 646B .github/dependabot.yml
+npm notice 1.3kB .github/SECURITY.md
+npm notice 2.3kB .github/workflows/ci-workflow.yaml
+npm notice 2.7kB .github/workflows/codeql-analysis.yml
+npm notice 2.3kB .github/workflows/publish-workflow.yaml
+npm notice 524B .github/workflows/release-major-workflow.yaml
+npm notice 524B .github/workflows/release-minor-workflow.yaml
+npm notice 524B .github/workflows/release-patch-workflow.yaml
+npm notice 1.4kB .github/workflows/upgrade-deps-workflow.yaml
+npm notice 221B .rtk.json
+npm notice 36.3kB AGENTS.md
+npm notice 3.3kB CHANGELOG.md
+npm notice 1.1kB LICENSE
+npm notice 8.7kB Makefile
+npm notice 185B Makefile-extras
+npm notice 9.7kB README.md
+npm notice 9.6kB avatar.jpg
+npm notice 115B eslint.config.js
+npm notice 952B examples/mineflayer-chatgpt-bot.js
+npm notice 435B examples/mineflayer-chatgpt.sh
+npm notice 780B lib/conversation.js
+npm notice 1.7kB lib/memory.js
+npm notice 6.2kB lib/message-client.js
+npm notice 1.0kB lib/message.js
+npm notice 5.7kB lib/mineflayer-chatgpt.js
+npm notice 3.8kB lib/moderation-client.js
+npm notice 10.1kB lib/moderator.js
+npm notice 4.3kB lib/validator.js
+npm notice 1.5kB package.json
+npm notice 474B suntory.yml
+npm notice 1.4kB test-integration/bot.yml
+npm notice 272B test-integration/fixtures/docker-compose.yaml
+npm notice 774B test-integration/fixtures/Makefile
+npm notice 3.9kB test/conversation.js
+npm notice 5.2kB test/memory.js
+npm notice 9.8kB test/message-client.js
+npm notice 2.1kB test/message.js
+npm notice 19.3kB test/mineflayer-chatgpt.js
+npm notice 4.8kB test/moderation-client.js
+npm notice 16.4kB test/moderator.js
+npm notice 3.8kB test/validator.js
+npm notice Tarball Details
+npm notice name: mineflayer-chatgpt
+npm notice version: 2.0.1-pre.0
+npm notice filename: mineflayer-chatgpt-2.0.1-pre.0.tgz
+npm notice package size: 51.9 kB
+npm notice unpacked size: 197.8 kB
+npm notice shasum: b507459d95d161b11de6549396bf4c9fb4270fa5
+npm notice integrity: sha512-l68+o7LcYJRcl[...]u1QUppDGAM/zw==
+npm notice total files: 45
+npm notice
+mineflayer-chatgpt-2.0.1-pre.0.tgz

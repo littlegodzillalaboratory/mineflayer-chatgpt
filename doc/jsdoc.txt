@@ -1,0 +1,59 @@
+- Loading renderer
+[32m✔[39m Loading renderer (550ms)
+- Validating options
+[32m✔[39m Validating options (1ms)
+- Reading sources & docs
+[32m✔[39m Reading sources & docs (3ms)
+- Resolving prose images
+[32m✔[39m Resolving prose images (2ms)
+- Generating pages
+[32m✔[39m Generating pages (127ms)
+- Rendering site
+[32m✔[39m Rendering site (792ms)
+- Cleaning output
+[32m✔[39m Cleaning output (28ms)
+- Writing files
+[32m✔[39m Writing files (10ms)
+clean-jsdoc-theme — build complete in 0.79s
+Output: .bob/doc/jsdoc/  (16 pages, 25 assets)
+
+  Route                                            Size    (gzip)
+─────────────────────────────────────────────────────────────────
+  /                                             88.0 kB   10.8 kB
+  /conversation                                 34.4 kB    5.9 kB
+  /global                                       92.4 kB    8.9 kB
+  /memory                                       40.7 kB    6.2 kB
+  /message                                      37.3 kB    6.1 kB
+  /messageclient                                38.5 kB    6.7 kB
+  /moderationclient                             43.2 kB    6.7 kB
+  /source                                       17.8 kB    3.8 kB
+  /source/conversation-js                       16.1 kB    3.9 kB
+  /source/memory-js                             17.0 kB    4.1 kB
+  /source/message-client-js                     21.8 kB    5.7 kB
+  /source/message-js                            16.4 kB    3.9 kB
+  /source/mineflayer-chatgpt-js                 21.1 kB    5.2 kB
+  /source/moderation-client-js                  19.2 kB    4.9 kB
+  /source/moderator-js                          25.6 kB    6.1 kB
+  /source/validator-js                          19.8 kB    4.4 kB
+─────────────────────────────────────────────────────────────────
+  Assets
+  _assets/styles.mya7epme-f2058ef0.css          45.0 kB    8.5 kB
+  _assets/search-index.mya7epme-f2058ef0.json   23.4 kB    5.4 kB
+  _islands/theme-toggle-JW3T2MP5.js               818 B     451 B
+  _islands/settings-YVVUNS6Y.js                   814 B     448 B
+  _islands/code-viewer-KG6UC3W5.js                880 B     468 B
+  _islands/embed-BDGEH226.js                      899 B     524 B
+  _islands/playground-65AQBZBI.js                 957 B     527 B
+  _islands/tabs-NRSQKCSU.js                      1.7 kB     775 B
+  _islands/sidebar-VVBDIZ2R.js                    818 B     450 B
+  _islands/mobile-nav-3NPXJ3PX.js                 816 B     450 B
+  _islands/toc-QKGGPBYP.js                        809 B     445 B
+  _islands/toc-mobile-NGKLYLY4.js                 816 B     450 B
+  _islands/cmdk-Q4M7P3KI.js                       815 B     448 B
+  _islands/code-tabs-4N5C2Y7M.js                  820 B     451 B
+  _islands/copy-btn-TFX2PFUD.js                   706 B     443 B
+  _islands/copy-page-VYNNJJ5L.js                  815 B     450 B
+  _islands/chunk-PDQ4WC3J.js                   592.5 kB  138.3 kB
+  _assets/avatar.44db7741.jpg                    9.6 kB    6.6 kB
+─────────────────────────────────────────────────────────────────
+  HTML 549.3 kB · Markdown 36.3 kB · Assets 682.9 kB · Total 1.3 MB
