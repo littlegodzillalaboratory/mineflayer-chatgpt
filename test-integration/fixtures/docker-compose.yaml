@@ -1,13 +1,12 @@
 ---
-version: '3.8'
+name: mineflayer-chatgpt-test-integration
 services:
   minecraft_server:
     image: itzg/minecraft-server:2026.3.1-java21-alpine
-    network_mode: bridge
     ports:
       - '25565:25565'
     environment:
       EULA: 'TRUE'
       TYPE: 'VANILLA'
-      VERSION: '1.21.4'
+      VERSION: '1.21.11'
       ONLINE_MODE: 'FALSE'
