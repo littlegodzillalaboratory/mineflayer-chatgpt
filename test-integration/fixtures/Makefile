@@ -1,4 +1,5 @@
 REPO_ROOT := $(abspath $(dir $(lastword $(MAKEFILE_LIST)))/../..)
+COMPOSE = docker compose -f $(REPO_ROOT)/test-integration/fixtures/docker-compose.yaml
 
 install-mineflayer-chatgpt:
 	cd $(REPO_ROOT) && \
@@ -6,13 +7,15 @@ install-mineflayer-chatgpt:
 		npm link . && \
 		npm link mineflayer-chatgpt
 
+# Wait for the server image's health check, so that the bot can connect straight away
 start-minecraft-server:
-	docker compose -f $(REPO_ROOT)/test-integration/fixtures/docker-compose.yaml run -d minecraft_server
+	$(COMPOSE) up --detach --wait --wait-timeout 300
 
 stop-minecraft-server:
-	docker rm $$(docker stop $$(docker ps -a | grep itzg/minecraft-server | awk -v i="^$$1.*" '{if($$2~i){print$$1}}'))
+	$(COMPOSE) down --volumes
 
-get-minecraft-server-ip-address:
-	@docker inspect -f '{{ range .NetworkSettings.Networks }}{{ .IPAddress }}{{ end }}' $$(docker ps -a | grep itzg/minecraft-server | awk -v i="^$$1.*" '{if($$2~i){print$$1}}')
+# The example bot exits with an error by itself, because its API keys are invalid
+run-bot:
+	@HOST=localhost node $(REPO_ROOT)/examples/mineflayer-chatgpt-bot.js
 
-.PHONY: install-mineflayer-chatgpt start-minecraft-server stop-minecraft-server get-minecraft-server-ip-address
+.PHONY: install-mineflayer-chatgpt start-minecraft-server stop-minecraft-server run-bot
