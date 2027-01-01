@@ -35,9 +35,9 @@ npm notice 10.1kB lib/moderator.js
 npm notice 4.3kB lib/validator.js
 npm notice 1.5kB package.json
 npm notice 474B suntory.yml
-npm notice 1.4kB test-integration/bot.yml
-npm notice 272B test-integration/fixtures/docker-compose.yaml
-npm notice 774B test-integration/fixtures/Makefile
+npm notice 935B test-integration/bot.yml
+npm notice 275B test-integration/fixtures/docker-compose.yaml
+npm notice 734B test-integration/fixtures/Makefile
 npm notice 3.9kB test/conversation.js
 npm notice 5.2kB test/memory.js
 npm notice 9.8kB test/message-client.js
@@ -50,10 +50,10 @@ npm notice Tarball Details
 npm notice name: mineflayer-chatgpt
 npm notice version: 2.0.1-pre.0
 npm notice filename: mineflayer-chatgpt-2.0.1-pre.0.tgz
-npm notice package size: 51.9 kB
-npm notice unpacked size: 197.8 kB
-npm notice shasum: b507459d95d161b11de6549396bf4c9fb4270fa5
-npm notice integrity: sha512-l68+o7LcYJRcl[...]u1QUppDGAM/zw==
+npm notice package size: 51.8 kB
+npm notice unpacked size: 197.4 kB
+npm notice shasum: c796e1270b02011f11143e0bbdde5842ac0713c4
+npm notice integrity: sha512-nHWqo72YQXkNW[...]tJjlh0uHr/jnQ==
 npm notice total files: 45
 npm notice
 mineflayer-chatgpt-2.0.1-pre.0.tgz

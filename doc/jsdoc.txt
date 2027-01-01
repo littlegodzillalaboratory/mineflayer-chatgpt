@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (781ms)
+[32m✔[39m Loading renderer (547ms)
 - Validating options
 [32m✔[39m Validating options (1ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (3ms)
+[32m✔[39m Reading sources & docs (2ms)
 - Resolving prose images
 [32m✔[39m Resolving prose images (3ms)
 - Generating pages
-[32m✔[39m Generating pages (169ms)
+[32m✔[39m Generating pages (121ms)
 - Rendering site
-[32m✔[39m Rendering site (1.0s)
+[32m✔[39m Rendering site (761ms)
 - Cleaning output
-[32m✔[39m Cleaning output (33ms)
+[32m✔[39m Cleaning output (25ms)
 - Writing files
-[32m✔[39m Writing files (19ms)
-clean-jsdoc-theme — build complete in 1.04s
+[32m✔[39m Writing files (9ms)
+clean-jsdoc-theme — build complete in 0.76s
 Output: .bob/doc/jsdoc/  (16 pages, 25 assets)
 
   Route                                            Size    (gzip)
@@ -37,8 +37,8 @@ Output: .bob/doc/jsdoc/  (16 pages, 25 assets)
   /source/validator-js                          19.8 kB    4.4 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.mya9hnvi-f2058ef0.css          45.0 kB    8.5 kB
-  _assets/search-index.mya9hnvi-f2058ef0.json   23.4 kB    5.4 kB
+  _assets/styles.mycu7w8z-f2058ef0.css          45.0 kB    8.5 kB
+  _assets/search-index.mycu7w8z-f2058ef0.json   23.4 kB    5.4 kB
   _islands/theme-toggle-JW3T2MP5.js               818 B     451 B
   _islands/settings-YVVUNS6Y.js                   814 B     448 B
   _islands/code-viewer-KG6UC3W5.js                880 B     468 B
